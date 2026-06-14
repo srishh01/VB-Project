@@ -1,0 +1,49 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="program33.master.vb" Inherits="wsd_practical_questions_from3que.program331" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style1 {
+            width: 272px;
+        }
+        .auto-style2 {
+            width: 145px;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+                <table style="width:100%; border-color:blue;" border="1">
+                    <tr>
+                        <td>
+                            <asp:Image ID="Image1" runat="server" ImageUrl="~\img\sxca.jpeg" Width="150px" />
+                        </td>
+                        <td><center><h1><strong>St. Xavier&#39;s College(Autonomous)</strong></h1></center></td>
+                    </tr>
+                    <tr>
+                        <td align="center">
+                            <asp:LinkButton ID="LinkButton1" runat="server" PostBackUrl="~/ManageStudent.aspx">Manage Student</asp:LinkButton>
+                            <br />
+                            <asp:LinkButton ID="LinkButton2" runat="server" PostBackUrl="~/StudentDetails.aspx">Student Details</asp:LinkButton>
+                            <br />
+                            <asp:LinkButton ID="LinkButton3" runat="server">Logout</asp:LinkButton>
+                        </td>
+
+                        <td>
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+
+                            </asp:ContentPlaceHolder>
+                        </td>
+                    </tr>
+           
+                </table>
+        </div>
+    </form>
+</body>
+</html>

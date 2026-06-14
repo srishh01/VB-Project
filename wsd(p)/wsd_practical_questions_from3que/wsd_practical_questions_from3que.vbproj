@@ -1,0 +1,674 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>
+    </SchemaVersion>
+    <ProjectGuid>{B2936A0C-A24E-4341-ABC0-BED28496EFA0}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <RootNamespace>wsd_practical_questions_from3que</RootNamespace>
+    <AssemblyName>wsd_practical_questions_from3que</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <MyType>Custom</MyType>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44331</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>wsd_practical_questions_from3que.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>wsd_practical_questions_from3que.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Collections.Specialized" />
+    <Import Include="System.Configuration" />
+    <Import Include="System.Text" />
+    <Import Include="System.Text.RegularExpressions" />
+    <Import Include="System.Web" />
+    <Import Include="System.Web.Caching" />
+    <Import Include="System.Web.SessionState" />
+    <Import Include="System.Web.Security" />
+    <Import Include="System.Web.Profile" />
+    <Import Include="System.Web.UI" />
+    <Import Include="System.Web.UI.WebControls" />
+    <Import Include="System.Web.UI.WebControls.WebParts" />
+    <Import Include="System.Web.UI.HtmlControls" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="App_Data\Database1.mdb" />
+    <Content Include="CalendarDOB.aspx" />
+    <Content Include="data1.txt" />
+    <Content Include="DisplayForm%28program4%29.aspx" />
+    <Content Include="DisplayForm%28program7%29.aspx" />
+    <Content Include="ese.aspx" />
+    <Content Include="File3.txt" />
+    <Content Include="Global.asax" />
+    <Content Include="ImageDemo.aspx" />
+    <Content Include="Laptop3.aspx" />
+    <Content Include="Laptop2.aspx" />
+    <Content Include="Laptop1.aspx" />
+    <Content Include="LoginPage.aspx" />
+    <Content Include="ManageStudent.aspx" />
+    <Content Include="newPage.aspx" />
+    <Content Include="page1%281%29.aspx" />
+    <Content Include="Phone1.aspx" />
+    <Content Include="Phone2.aspx" />
+    <Content Include="Phone3.aspx" />
+    <Content Include="Phone4.aspx" />
+    <Content Include="Phone5.aspx" />
+    <Content Include="Phone6.aspx" />
+    <Content Include="Phone7.aspx" />
+    <Content Include="Phone8.aspx" />
+    <Content Include="Phone9.aspx" />
+    <Content Include="Product.aspx" />
+    <Content Include="ProductDetails.aspx" />
+    <Content Include="program10.aspx" />
+    <Content Include="program11.aspx" />
+    <Content Include="program12.aspx" />
+    <Content Include="program13.aspx" />
+    <Content Include="program14.aspx" />
+    <Content Include="program15.aspx" />
+    <Content Include="program16.aspx" />
+    <Content Include="program17.aspx" />
+    <Content Include="program18.aspx" />
+    <Content Include="program20.aspx" />
+    <Content Include="program21.aspx" />
+    <Content Include="program21_2Page.aspx" />
+    <Content Include="program22.aspx" />
+    <Content Include="program23.aspx" />
+    <Content Include="program24.aspx" />
+    <Content Include="program25.aspx" />
+    <Content Include="first.aspx" />
+    <Content Include="program26.aspx" />
+    <Content Include="program27.aspx" />
+    <Content Include="program28.aspx" />
+    <Content Include="program29.aspx" />
+    <Content Include="program31.aspx" />
+    <Content Include="program32.aspx" />
+    <Content Include="program4.aspx" />
+    <Content Include="program7.aspx" />
+    <Content Include="program8.aspx" />
+    <Content Include="program9.aspx" />
+    <Content Include="Q13%281%29.aspx" />
+    <Content Include="Second.aspx" />
+    <Content Include="StudentDetails.aspx" />
+    <Content Include="Web.config" />
+    <Content Include="program3.aspx" />
+    <Content Include="panel_control_demo.aspx" />
+    <Content Include="program6.aspx" />
+    <Content Include="program13.xml" />
+    <Content Include="WebForm4.aspx" />
+    <Content Include="XMLFile1.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_Code\Class1.vb" />
+    <Compile Include="CalendarDOB.aspx.designer.vb">
+      <DependentUpon>CalendarDOB.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CalendarDOB.aspx.vb">
+      <DependentUpon>CalendarDOB.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="DisplayForm%28program4%29.aspx.designer.vb">
+      <DependentUpon>DisplayForm%28program4%29.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DisplayForm%28program4%29.aspx.vb">
+      <DependentUpon>DisplayForm%28program4%29.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="DisplayForm%28program7%29.aspx.designer.vb">
+      <DependentUpon>DisplayForm%28program7%29.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DisplayForm%28program7%29.aspx.vb">
+      <DependentUpon>DisplayForm%28program7%29.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="ese.aspx.designer.vb">
+      <DependentUpon>ese.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ese.aspx.vb">
+      <DependentUpon>ese.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Global.asax.vb">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="ImageDemo.aspx.designer.vb">
+      <DependentUpon>ImageDemo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ImageDemo.aspx.vb">
+      <DependentUpon>ImageDemo.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Laptop3.aspx.designer.vb">
+      <DependentUpon>Laptop3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Laptop3.aspx.vb">
+      <DependentUpon>Laptop3.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Laptop2.aspx.designer.vb">
+      <DependentUpon>Laptop2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Laptop2.aspx.vb">
+      <DependentUpon>Laptop2.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Laptop1.aspx.designer.vb">
+      <DependentUpon>Laptop1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Laptop1.aspx.vb">
+      <DependentUpon>Laptop1.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="LoginPage.aspx.designer.vb">
+      <DependentUpon>LoginPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LoginPage.aspx.vb">
+      <DependentUpon>LoginPage.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="ManageStudent.aspx.designer.vb">
+      <DependentUpon>ManageStudent.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageStudent.aspx.vb">
+      <DependentUpon>ManageStudent.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\MyExtensions\MyWebExtension.vb">
+      <VBMyExtensionTemplateID>Microsoft.VisualBasic.Web.MyExtension</VBMyExtensionTemplateID>
+      <VBMyExtensionTemplateVersion>1.0.0.0</VBMyExtensionTemplateVersion>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="newPage.aspx.designer.vb">
+      <DependentUpon>newPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="newPage.aspx.vb">
+      <DependentUpon>newPage.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="page1%281%29.aspx.designer.vb">
+      <DependentUpon>page1%281%29.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="page1%281%29.aspx.vb">
+      <DependentUpon>page1%281%29.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Phone1.aspx.designer.vb">
+      <DependentUpon>Phone1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Phone1.aspx.vb">
+      <DependentUpon>Phone1.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Phone2.aspx.designer.vb">
+      <DependentUpon>Phone2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Phone2.aspx.vb">
+      <DependentUpon>Phone2.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Phone3.aspx.designer.vb">
+      <DependentUpon>Phone3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Phone3.aspx.vb">
+      <DependentUpon>Phone3.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Phone4.aspx.designer.vb">
+      <DependentUpon>Phone4.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Phone4.aspx.vb">
+      <DependentUpon>Phone4.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Phone5.aspx.designer.vb">
+      <DependentUpon>Phone5.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Phone5.aspx.vb">
+      <DependentUpon>Phone5.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Phone6.aspx.designer.vb">
+      <DependentUpon>Phone6.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Phone6.aspx.vb">
+      <DependentUpon>Phone6.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Phone7.aspx.designer.vb">
+      <DependentUpon>Phone7.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Phone7.aspx.vb">
+      <DependentUpon>Phone7.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Phone8.aspx.designer.vb">
+      <DependentUpon>Phone8.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Phone8.aspx.vb">
+      <DependentUpon>Phone8.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Phone9.aspx.designer.vb">
+      <DependentUpon>Phone9.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Phone9.aspx.vb">
+      <DependentUpon>Phone9.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Product.aspx.designer.vb">
+      <DependentUpon>Product.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Product.aspx.vb">
+      <DependentUpon>Product.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="ProductDetails.aspx.designer.vb">
+      <DependentUpon>ProductDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ProductDetails.aspx.vb">
+      <DependentUpon>ProductDetails.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program10.aspx.designer.vb">
+      <DependentUpon>program10.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program10.aspx.vb">
+      <DependentUpon>program10.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program11.aspx.designer.vb">
+      <DependentUpon>program11.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program11.aspx.vb">
+      <DependentUpon>program11.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program12.aspx.designer.vb">
+      <DependentUpon>program12.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program12.aspx.vb">
+      <DependentUpon>program12.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program13.aspx.designer.vb">
+      <DependentUpon>program13.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program13.aspx.vb">
+      <DependentUpon>program13.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program14.aspx.designer.vb">
+      <DependentUpon>program14.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program14.aspx.vb">
+      <DependentUpon>program14.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="program15.aspx.designer.vb">
+      <DependentUpon>program15.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program15.aspx.vb">
+      <DependentUpon>program15.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program16.aspx.designer.vb">
+      <DependentUpon>program16.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program16.aspx.vb">
+      <DependentUpon>program16.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program17.aspx.designer.vb">
+      <DependentUpon>program17.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program17.aspx.vb">
+      <DependentUpon>program17.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program18.aspx.designer.vb">
+      <DependentUpon>program18.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program18.aspx.vb">
+      <DependentUpon>program18.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="program20.aspx.designer.vb">
+      <DependentUpon>program20.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program20.aspx.vb">
+      <DependentUpon>program20.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program21.aspx.designer.vb">
+      <DependentUpon>program21.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program21.aspx.vb">
+      <DependentUpon>program21.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program21_2Page.aspx.designer.vb">
+      <DependentUpon>program21_2Page.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program21_2Page.aspx.vb">
+      <DependentUpon>program21_2Page.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program22.aspx.designer.vb">
+      <DependentUpon>program22.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program22.aspx.vb">
+      <DependentUpon>program22.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program23.aspx.designer.vb">
+      <DependentUpon>program23.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program23.aspx.vb">
+      <DependentUpon>program23.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program24.aspx.designer.vb">
+      <DependentUpon>program24.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program24.aspx.vb">
+      <DependentUpon>program24.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program25.aspx.designer.vb">
+      <DependentUpon>program25.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program25.aspx.vb">
+      <DependentUpon>program25.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program26.aspx.designer.vb">
+      <DependentUpon>program26.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program26.aspx.vb">
+      <DependentUpon>program26.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program27.aspx.designer.vb">
+      <DependentUpon>program27.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program27.aspx.vb">
+      <DependentUpon>program27.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program28.aspx.designer.vb">
+      <DependentUpon>program28.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program28.aspx.vb">
+      <DependentUpon>program28.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program29.aspx.designer.vb">
+      <DependentUpon>program29.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program29.aspx.vb">
+      <DependentUpon>program29.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program3.aspx.designer.vb">
+      <DependentUpon>program3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program3.aspx.vb">
+      <DependentUpon>program3.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="panel_control_demo.aspx.designer.vb">
+      <DependentUpon>panel_control_demo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="panel_control_demo.aspx.vb">
+      <DependentUpon>panel_control_demo.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="first.aspx.designer.vb">
+      <DependentUpon>first.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="first.aspx.vb">
+      <DependentUpon>first.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program31.aspx.designer.vb">
+      <DependentUpon>program31.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program31.aspx.vb">
+      <DependentUpon>program31.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program32.aspx.designer.vb">
+      <DependentUpon>program32.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program32.aspx.vb">
+      <DependentUpon>program32.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program33.Master.designer.vb">
+      <DependentUpon>program33.Master</DependentUpon>
+    </Compile>
+    <Compile Include="program33.Master.vb">
+      <DependentUpon>program33.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="program4.aspx.designer.vb">
+      <DependentUpon>program4.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program4.aspx.vb">
+      <DependentUpon>program4.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program6.aspx.designer.vb">
+      <DependentUpon>program6.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program6.aspx.vb">
+      <DependentUpon>program6.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program7.aspx.designer.vb">
+      <DependentUpon>program7.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program7.aspx.vb">
+      <DependentUpon>program7.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program8.aspx.designer.vb">
+      <DependentUpon>program8.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program8.aspx.vb">
+      <DependentUpon>program8.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="program9.aspx.designer.vb">
+      <DependentUpon>program9.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="program9.aspx.vb">
+      <DependentUpon>program9.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Q13%281%29.aspx.designer.vb">
+      <DependentUpon>Q13%281%29.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Q13%281%29.aspx.vb">
+      <DependentUpon>Q13%281%29.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="Second.aspx.designer.vb">
+      <DependentUpon>Second.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Second.aspx.vb">
+      <DependentUpon>Second.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="StudentDetails.aspx.designer.vb">
+      <DependentUpon>StudentDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="StudentDetails.aspx.vb">
+      <DependentUpon>StudentDetails.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+    <Compile Include="WebForm4.aspx.designer.vb">
+      <DependentUpon>WebForm4.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="WebForm4.aspx.vb">
+      <DependentUpon>WebForm4.aspx</DependentUpon>
+      <SubType>ASPXCodebehind</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="packages.config" />
+    <Content Include="program33.Master" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="img\" />
+    <Folder Include="item\" />
+    <Folder Include="My Project\ProductImage\" />
+    <Folder Include="ProductImage\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>59139</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44331/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
