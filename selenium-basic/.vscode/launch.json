@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch GoogleSearchTest (UI)",
+            "request": "launch",
+            "mainClass": "com.example.GoogleSearchTest"
+        },
+        {
+            "type": "java",
+            "name": "Launch GoogleSearchTest (Headless)",
+            "request": "launch",
+            "mainClass": "com.example.GoogleSearchTest",
+            "args": ["--headless"]
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "java.dependency.packagePresentation": "hierarchical",
+    "java.project.sourcePaths": [
+        "demoProject/My Project",
+        "demoProject",
+        "selenium-basic/src/main/java/com/example"
+    ]
+}
